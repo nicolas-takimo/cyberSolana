@@ -1,0 +1,17 @@
+{
+  "sensor_id": "TEMP_001",
+  "timestamp": 1760898094,
+  "readings": {
+    "temperature": 26.37,
+    "humidity": 61.97,
+    "pressure": 987.56
+  },
+  "location": {
+    "lat": -23.5505,
+    "lon": -46.6333
+  },
+  "metadata": {
+    "device": "RaspberryPi_4B",
+    "firmware": "v1.0.0"
+  }
+}
